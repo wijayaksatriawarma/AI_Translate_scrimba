@@ -1,0 +1,119 @@
+*{
+  box-sizing: border-box;
+}
+body{
+  margin: 0;
+  padding: 20px;
+  font-family: "Inter", sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #999999;
+}
+
+header{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 400px;
+  margin: 0 auto; 
+  background-image: url(assets/worldmap.png);    
+  background-position: -100px 10px;  
+  padding: 50px 0 ;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+}
+header div{
+  display: flex;
+  flex-direction: column;
+}
+.header-top h1, .header-top p{
+  margin: 0;
+  color: white;
+}
+img{
+  width: 100px;
+  margin-right: 15px;
+}
+
+main{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 400px;
+  margin: 0 auto;
+  padding: 20px 0 ;
+  font-weight:bold;
+  border-bottom-left-radius: 5px;
+  border-bottom-right-radius: 5px;
+  background-color: white;
+}
+form{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 360px;
+  border: 4px solid black;
+  border-radius: 15px;
+  padding: 0 20px 30px 20px;
+}
+form p{
+  color: #1C325F;
+}
+form textarea{
+  width: 100%;
+  height: 100px;
+  padding: 10px;
+  resize: none;
+  border-radius: 8px;
+  border: none;
+  background-color: #EFF0F4;
+  font-weight: bold;
+  font-size: 20px;
+  color: #333333;
+}
+form textarea.translated-text{
+  margin-bottom: 20px;
+}
+form textarea::placeholder{
+  font-weight: bold;
+  font-size: 20px;
+  color: #6B7280;
+}
+form .radio-group{
+  margin-bottom: 20px;
+}
+form .radio-option {
+  margin-bottom: 10px;
+  display: flex;              
+  align-items: center;        
+  gap: 10px;                
+}
+.radio-option label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.radio-option label img {
+  width: 30px;
+  height: 20px;
+  border: 1px solid #999999;
+}
+form button{
+  width: 100%;
+  height: 50px;
+  border-radius:5px;
+  background-color: #1C325F;
+  border: none;
+  color: white;
+  font-weight: bold;
+  font-size: 20px;
+  
+}
+
+
+
+

@@ -1,0 +1,48 @@
+<!doctype html>
+<html>
+    <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+        <header>
+            <img src="assets/globe.png">
+            <div class="header-top">
+                <h1>PollyGlot</h1>
+                <p>Perfect Translaton Every Time</p>
+            </div>
+        </header>
+        
+        <main>
+            <form id="form">
+                <p for="text-input" class="textarea-label">Text to translate</p>
+                <textarea id="text-input" name="text" placeholder="How are you?"></textarea>
+                
+                <p class="form-label">Select language</p>
+                
+                <div class="radio-group">
+                    <div class="radio-option">
+                        <input type="radio" id="french" name="language" value="french" checked>
+                        <label for="french">French <img src="assets/fr-flag.png"></label>
+                    </div>
+                    
+                    <div class="radio-option">
+                        <input type="radio" id="spanish" name="language" value="spanish">
+                        <label for="spanish">Spanish <img src="assets/sp-flag.png"></label>
+                    </div>
+                    
+                    <div class="radio-option">
+                        <input type="radio" id="japanese" name="language" value="japanese">
+                        <label for="japanese">Japanese <img src="assets/jpn-flag.png"></label>
+                    </div>
+                </div>
+                
+                <button type="submit">Translate</button>
+            </form>
+            </main>
+        <script src="index.js" type="module"></script>
+    </body>
+</html>
